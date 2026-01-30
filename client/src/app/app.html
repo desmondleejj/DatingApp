@@ -1,0 +1,13 @@
+<div class="card w-96 bg-base-100 card-xs shadow-sm">
+  <div class="card-body">
+    <h1 class="card-title text-red-500 font">{{ title }}</h1>
+    <ul class="list bg-base-100 rounded-box shadow-md">
+      @for (member of members(); track member.id) {
+        <li class="list-row">
+          <img class="size-10 rounded-box" src="profileImg.png" alt="profile pic" />
+          <div>{{ member.id }} {{ member.email }} {{ member.displayName }}</div>
+        </li>
+      }
+    </ul>
+  </div>
+</div>
